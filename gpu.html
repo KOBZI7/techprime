@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ვიდეო ბარათები | TechPrime</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        body { background-color: #f8f9fa; font-family: 'Segoe UI', sans-serif; }
+        .navbar { background: white !important; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        
+        .filter-section { background: white; border-radius: 12px; padding: 20px; position: sticky; top: 100px; }
+        
+        .product-card { 
+            border: none; border-radius: 15px; background: white; 
+            transition: 0.3s; overflow: hidden; height: 100%;
+        }
+        .product-card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        
+        .img-container { height: 200px; padding: 20px; display: flex; align-items: center; justify-content: center; }
+        .img-container img { max-width: 100%; max-height: 100%; object-fit: contain; }
+        
+        .price-tag { font-size: 1.4rem; font-weight: bold; color: #007bff; }
+        .old-price { text-decoration: line-through; color: #999; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top mb-4">
+    <div class="container">
+        <a class="navbar-brand fw-bold text-primary fs-3" href="index.html">TECH<span class="text-dark">PRIME</span></a>
+        <a href="index.html" class="btn btn-outline-secondary btn-sm rounded-pill"><i class="bi bi-arrow-left"></i> მთავარი</a>
+    </div>
+</nav>
+
+<div class="container pb-5">
+    <div class="row">
+        <aside class="col-lg-3 d-none d-lg-block">
+            <div class="filter-section shadow-sm">
+                <h5 class="fw-bold mb-3 border-bottom pb-2">ფილტრი</h5>
+                
+                <div class="mb-4">
+                    <label class="fw-bold mb-2">ბრენდი</label>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="nvid">
+                        <label class="form-check-label" for="nvid">NVIDIA GeForce</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="amd">
+                        <label class="form-check-label" for="amd">AMD Radeon</label>
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <label class="fw-bold mb-2">მეხსიერება</label>
+                    <select class="form-select form-select-sm">
+                        <option>ყველა</option>
+                        <option>8 GB</option>
+                        <option>12 GB</option>
+                        <option>16 GB</option>
+                        <option>24 GB</option>
+                    </select>
+                </div>
+
+                <button class="btn btn-primary w-100 rounded-pill">გაფილტვრა</button>
+            </div>
+        </aside>
+
+        <div class="col-lg-9">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="fw-bold">ვიდეო ბარათები</h2>
+                <span class="text-muted small">ნაპოვნია 7 პროდუქტი</span>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Existing cards -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="product-card shadow-sm">
+                        <div class="img-container">
+                            <img src="https://m.media-amazon.com/images/I/71u9SAsnSXL._AC_SL1500_.jpg" alt="RTX 4090">
+                        </div>
+                        <div class="p-3">
+                            <p class="text-primary small mb-1 fw-bold">NVIDIA</p>
+                            <h6 class="fw-bold mb-2">ASUS ROG Strix RTX 4090 OC</h6>
+                            <div class="d-flex align-items-center mb-3">
+                                <span class="price-tag me-2">5,790 ₾</span>
+                                <span class="old-price">6,200 ₾</span>
+                            </div>
+                            <button class="btn btn-primary w-100 rounded-pill py-2">კალათაში <i class="bi bi-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-6">
+                    <div class="product-card shadow-sm">
+                        <div class="img-container">
+                            <img src="https://m.media-amazon.com/images/I/81z3TfGf8hL._AC_SL1500_.jpg" alt="RTX 4070">
+                        </div>
+                        <div class="p-3">
+                            <p class="text-primary small mb-1 fw-bold">NVIDIA</p>
+                            <h6 class="fw-bold mb-2">MSI RTX 4070 Gaming X Slim</h6>
+                            <div class="price-tag mb-3">2,150 ₾</div>
+                            <button class="btn btn-primary w-100 rounded-pill py-2">კალათაში <i class="bi bi-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-6">
+                    <div class="product-card shadow-sm">
+                        <div class="img-container">
+                            <img src="https://m.media-amazon.com/images/I/81O6I9-Mh3L._AC_SL1500_.jpg" alt="RX 7900">
+                        </div>
+                        <div class="p-3">
+                            <p class="text-danger small mb-1 fw-bold">AMD</p>
+                            <h6 class="fw-bold mb-2">Sapphire Pulse RX 7900 XTX</h6>
+                            <div class="price-tag mb-3">3,200 ₾</div>
+                            <button class="btn btn-primary w-100 rounded-pill py-2">კალათაში <i class="bi bi-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-6">
+                    <div class="product-card shadow-sm">
+                        <div class="img-container">
+                            <img src="https://m.media-amazon.com/images/I/71Yt4r-WjHL._AC_SL1500_.jpg" alt="RTX 4060">
+                        </div>
+                        <div class="p-3">
+                            <p class="text-primary small mb-1 fw-bold">NVIDIA</p>
+                            <h6 class="fw-bold mb-2">GIGABYTE RTX 4060 Eagle OC</h6>
+                            <div class="price-tag mb-3">1,050 ₾</div>
+                            <button class="btn btn-primary w-100 rounded-pill py-2">კალათაში <i class="bi bi-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- New cards added -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="product-card shadow-sm">
+                        <div class="img-container">
+                            <img src="https://m.media-amazon.com/images/I/81ZVhXKk7ML._AC_SL1500_.jpg" alt="RTX 4080">
+                        </div>
+                        <div class="p-3">
+                            <p class="text-primary small mb-1 fw-bold">NVIDIA</p>
+                            <h6 class="fw-bold mb-2">ASUS TUF RTX 4080 Super</h6>
+                            <div class="price-tag mb-3">3,950 ₾</div>
+                            <button class="btn btn-primary w-100 rounded-pill py-2">კალათაში <i class="bi bi-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-6">
+                    <div class="product-card shadow-sm">
+                        <div class="img-container">
+                            <img src="https://m.media-amazon.com/images/I/81M9g9zvYDL._AC_SL1500_.jpg" alt="RX 7800 XT">
+                        </div>
+                        <div class="p-3">
+                            <p class="text-danger small mb-1 fw-bold">AMD</p>
+                            <h6 class="fw-bold mb-2">PowerColor RX 7800 XT Hellhound</h6>
+                            <div class="price-tag mb-3">1,950 ₾</div>
+                            <button class="btn btn-primary w-100 rounded-pill py-2">კალათაში <i class="bi bi-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-6">
+                    <div class="product-card shadow-sm">
+                        <div class="img-container">
+                            <img src="https://m.media-amazon.com/images/I/71N0k5C8u1L._AC_SL1500_.jpg" alt="RTX 4070 Ti">
+                        </div>
+                        <div class="p-3">
+                            <p class="text-primary small mb-1 fw-bold">NVIDIA</p>
+                            <h6 class="fw-bold mb-2">MSI RTX 4070 Ti Ventus 3X</h6>
+                            <div class="price-tag mb-3">2,650 ₾</div>
+                            <button class="btn btn-primary w-100 rounded-pill py-2">კალათაში <i class="bi bi-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                            <!-- More added cards -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="product-card shadow-sm">
+                        <div class="img-container">
+                            <img src="https://m.media-amazon.com/images/I/71E6zYgN2dL._AC_SL1500_.jpg" alt="RTX 3050">
+                        </div>
+                        <div class="p-3">
+                            <p class="text-primary small mb-1 fw-bold">NVIDIA</p>
+                            <h6 class="fw-bold mb-2">ZOTAC RTX 3050 Twin Edge</h6>
+                            <div class="price-tag mb-3">750 ₾</div>
+                            <button class="btn btn-primary w-100 rounded-pill py-2">კალათაში <i class="bi bi-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-6">
+                    <div class="product-card shadow-sm">
+                        <div class="img-container">
+                            <img src="https://m.media-amazon.com/images/I/81vG9s0dHfL._AC_SL1500_.jpg" alt="RX 7600">
+                        </div>
+                        <div class="p-3">
+                            <p class="text-danger small mb-1 fw-bold">AMD</p>
+                            <h6 class="fw-bold mb-2">ASRock RX 7600 Challenger</h6>
+                            <div class="price-tag mb-3">1,150 ₾</div>
+                            <button class="btn btn-primary w-100 rounded-pill py-2">კალათაში <i class="bi bi-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-6">
+                    <div class="product-card shadow-sm">
+                        <div class="img-container">
+                            <img src="https://m.media-amazon.com/images/I/81x6+3KxVPL._AC_SL1500_.jpg" alt="RTX 3060">
+                        </div>
+                        <div class="p-3">
+                            <p class="text-primary small mb-1 fw-bold">NVIDIA</p>
+                            <h6 class="fw-bold mb-2">Palit RTX 3060 Dual</h6>
+                            <div class="price-tag mb-3">1,250 ₾</div>
+                            <button class="btn btn-primary w-100 rounded-pill py-2">კალათაში <i class="bi bi-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-6">
+                    <div class="product-card shadow-sm">
+                        <div class="img-container">
+                            <img src="https://m.media-amazon.com/images/I/71wqz6k8QEL._AC_SL1500_.jpg" alt="RX 6700 XT">
+                        </div>
+                        <div class="p-3">
+                            <p class="text-danger small mb-1 fw-bold">AMD</p>
+                            <h6 class="fw-bold mb-2">XFX RX 6700 XT Speedster</h6>
+                            <div class="price-tag mb-3">1,480 ₾</div>
+                            <button class="btn btn-primary w-100 rounded-pill py-2">კალათაში <i class="bi bi-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

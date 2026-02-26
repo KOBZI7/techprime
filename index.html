@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechPrime | Premium PC Hardware</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        :root { --main-blue: #007bff; --dark-gray: #1a1a1a; }
+        body { font-family: 'Segoe UI', sans-serif; background-color: #f8f9fa; }
+        
+        .navbar { background: white !important; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .nav-link { font-weight: 500; cursor: pointer; transition: 0.3s; }
+        .nav-link:hover { color: var(--main-blue) !important; }
+
+        .carousel-item { height: 450px; }
+        .carousel-item img { object-fit: cover; height: 100%; filter: brightness(0.6); }
+        
+        .category-card { 
+            border: none; border-radius: 15px; transition: 0.3s; background: white; height: 100%; 
+        }
+        .category-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+        .img-container { height: 200px; padding: 20px; display: flex; align-items: center; justify-content: center; }
+        .img-container img { max-width: 100%; max-height: 100%; object-fit: contain; }
+
+        #userProfile { display: flex; align-items: center; gap: 15px; }
+        .user-name { font-weight: bold; color: var(--main-blue); }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary fs-3" href="index.html">TECH<span class="text-dark">PRIME</span></a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">მთავარი</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">კომპონენტები</a>
+                        <ul class="dropdown-menu border-0 shadow">
+                            <li><a class="dropdown-item" href="processors.html">პროცესორები</a></li>
+                            <li><a class="dropdown-item" href="gpu.html">ვიდეო ბარათები</a></li>
+                            <li><a class="dropdown-item" href="ram.html">ოპერატიული</a></li>
+                            <li><a class="dropdown-item" href="ssd.html">SSD / მეხსიერება</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" data-bs-toggle="modal" data-bs-target="#contactModal">კონტაქტი</a></li>
+                </ul>
+
+                <div id="navAuthSection">
+                    <button class="btn btn-primary rounded-pill px-4 fw-bold" id="loginBtn" data-bs-toggle="modal" data-bs-target="#authModal">შესვლა</button>
+                    <div id="userProfile" class="d-none">
+                        <span class="user-name">გამარჯობა, <span id="userNameDisplay"></span>!</span>
+                        <button class="btn btn-outline-danger btn-sm rounded-pill" onclick="logout()">გამოსვლა</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div id="heroSlider" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=1600" class="d-block w-100">
+                <div class="carousel-caption">
+                    <h1 class="display-4 fw-bold">Next-Gen Gaming</h1>
+                    <p class="fs-5">აღმოაჩინე უახლესი RTX,AMD-ის ვიდეო ბარათები.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="container py-5">
+        <h2 class="fw-bold mb-4">კატეგორიები</h2>
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="category-card shadow-sm text-center">
+                    <div class="img-container">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHEBDWMij76NbEdm6EAdPBQOFChfZcZrvoyA&s" alt="CPU">
+                    </div>
+                    <div class="p-3 border-top">
+                        <h6 class="fw-bold">პროცესორები</h6>
+                        <a href="processors.html" class="btn btn-sm btn-outline-primary rounded-pill w-100 mt-2">ნახვა</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="category-card shadow-sm text-center">
+                    <div class="img-container">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNRXRqmKg1ZPHLEdmGGxJC9ZEMMzGkojjzUg&s" alt="GPU">
+                    </div>
+                    <div class="p-3 border-top">
+                        <h6 class="fw-bold">ვიდეო ბარათები</h6>
+                        <a href="gpu.html" class="btn btn-sm btn-outline-primary rounded-pill w-100 mt-2">ნახვა</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="category-card shadow-sm text-center">
+                    <div class="img-container">
+                        <img src="https://www.pngall.com/wp-content/uploads/5/RGB-Ram-Transparent.png" alt="RAM">
+                    </div>
+                    <div class="p-3 border-top">
+                        <h6 class="fw-bold">ოპერატიული</h6>
+                        <a href="ram.html" class="btn btn-sm btn-outline-primary rounded-pill w-100 mt-2">ნახვა</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="category-card shadow-sm text-center">
+                    <div class="img-container">
+                        <img src="https://m.media-amazon.com/images/I/71Yf96S6q7L._AC_SL1500_.jpg" alt="SSD">
+                    </div>
+                    <div class="p-3 border-top">
+                        <h6 class="fw-bold">მეხსიერება</h6>
+                        <a href="ssd.html" class="btn btn-sm btn-outline-primary rounded-pill w-100 mt-2">ნახვა</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow" style="border-radius: 20px;">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title fw-bold">კონტაქტი</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4 text-center">
+                    <p><i class="bi bi-telephone-fill me-2"></i> +995 599 12 34 56</p>
+                    <p><i class="bi bi-envelope-fill me-2"></i> support@techprime.ge</p>
+                    <p><i class="bi bi-geo-alt-fill me-2"></i> თბილისი, პეკინის #28</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="authModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow" style="border-radius: 20px;">
+                <div class="modal-body p-0">
+                    <ul class="nav nav-pills nav-justified bg-light p-2" style="border-radius: 20px 20px 0 0;">
+                        <li class="nav-item">
+                            <button class="nav-link active rounded-pill fw-bold" data-bs-toggle="pill" data-bs-target="#loginTab">შესვლა</button>
+                        </li>
+                        <li class="nav-item">
+                            <button class="nav-link rounded-pill fw-bold" data-bs-toggle="pill" data-bs-target="#regTab">რეგისტრაცია</button>
+                        </li>
+                    </ul>
+                    <div class="tab-content p-4">
+                        <div class="tab-pane fade show active" id="loginTab">
+                            <input type="email" id="lEmail" class="form-control rounded-pill mb-3" placeholder="ელ-ფოსტა">
+                            <input type="password" id="lPass" class="form-control rounded-pill mb-3" placeholder="პაროლი">
+                            <button class="btn btn-primary w-100 rounded-pill fw-bold" onclick="login()">შესვლა</button>
+                        </div>
+                        <div class="tab-pane fade" id="regTab">
+                            <input type="text" id="rName" class="form-control rounded-pill mb-3" placeholder="სრული სახელი">
+                            <input type="email" id="rEmail" class="form-control rounded-pill mb-3" placeholder="ელ-ფოსტა">
+                            <input type="password" id="rPass" class="form-control rounded-pill mb-3" placeholder="პაროლი">
+                            <button class="btn btn-dark w-100 rounded-pill fw-bold" onclick="register()">ექაუნთის შექმნა</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <footer>
+<div class="container my-5">
+
+<footer class="bg-dark text-white mt-5 pt-5 pb-3">
+    <div class="container">
+        <div class="d-flex justify-content-center mb-4">
+            <a href="#!" class="text-white fs-5 mx-2 social-icon"><i class="fab fa-facebook-f"></i></a>
+            <a href="#!" class="text-white fs-5 mx-2 social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="#!" class="text-white fs-5 mx-2 social-icon"><i class="fab fa-google"></i></a>
+            <a href="#!" class="text-white fs-5 mx-2 social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="#!" class="text-white fs-5 mx-2 social-icon"><i class="fab fa-linkedin"></i></a>
+            <a href="#!" class="text-white fs-5 mx-2 social-icon"><i class="fab fa-github"></i></a>
+        </div>
+
+        <div class="row text-center text-md-start">
+            <div class="col-md-4 mb-3">
+                <h6 class="fw-bold">TechPrime</h6>
+                <p class="small">აღმოაჩინე უახლესი კომპონენტები, გეიმინგი და მაღალი ხარისხის PC აქსესუარები.</p>
+            </div>
+            <div class="col-md-4 mb-3">
+                <h6 class="fw-bold">მხარდაჭერა</h6>
+                <ul class="list-unstyled small">
+                    <li>📞 +995 599 12 34 56</li>
+                    <li>✉ support@techprime.ge</li>
+                    <li>📍 თბილისი, პეკინის #28</li>
+                </ul>
+            </div>
+            <div class="col-md-4 mb-3">
+                <h6 class="fw-bold">გამოიყენე</h6>
+                <ul class="list-unstyled small">
+                    <li><a href="processors.html" class="text-white text-decoration-none">პროცესორები</a></li>
+                    <li><a href="gpu.html" class="text-white text-decoration-none">ვიდეო ბარათები</a></li>
+                    <li><a href="ram.html" class="text-white text-decoration-none">ოპერატიული</a></li>
+                    <li><a href="ssd.html" class="text-white text-decoration-none">SSD / მეხსიერება</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="text-center mt-4 pt-3 border-top border-secondary small">
+            © 2026 TechPrime.
+        </div>
+    </div>
+</footer>
+
+<style>
+    .social-icon:hover {
+        color: #003369;
+        transform: scale(1.2);
+        transition: 0.3s;
+    }
+
+    footer a:hover {
+        color: #00366f !important;
+        text-decoration: underline;
+    }
+</style>
+</div>
+</body>
+</html>

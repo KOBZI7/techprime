@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSD მეხსიერება | TechPrime</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        body { background-color: #f8f9fa; font-family: 'Segoe UI', sans-serif; }
+        .navbar { background: white !important; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .filter-section { background: white; border-radius: 12px; padding: 20px; position: sticky; top: 100px; }
+        .product-card { border: none; border-radius: 15px; background: white; transition: 0.3s; overflow: hidden; height: 100%; }
+        .product-card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .img-container { height: 200px; padding: 25px; display: flex; align-items: center; justify-content: center; }
+        .img-container img { max-width: 100%; max-height: 100%; object-fit: contain; }
+        .price-tag { font-size: 1.4rem; font-weight: bold; color: #007bff; }
+        .spec-badge { background: #f1f3f5; color: #495057; font-size: 0.75rem; padding: 4px 10px; border-radius: 5px; margin-right: 5px; }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top mb-4">
+    <div class="container">
+        <a class="navbar-brand fw-bold text-primary fs-3" href="index.html">TECH<span class="text-dark">PRIME</span></a>
+        <a href="index.html" class="btn btn-outline-secondary btn-sm rounded-pill"><i class="bi bi-arrow-left"></i> მთავარი</a>
+    </div>
+</nav>
+
+<div class="container pb-5">
+    <div class="row">
+        <aside class="col-lg-3 d-none d-lg-block">
+            <div class="filter-section shadow-sm">
+                <h5 class="fw-bold mb-3 border-bottom pb-2">ფილტრი</h5>
+                <div class="mb-4">
+                    <label class="fw-bold mb-2">ტიპი</label>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="nvme" checked>
+                        <label class="form-check-label" for="nvme">NVMe M.2</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="sata">
+                        <label class="form-check-label" for="sata">SATA SSD</label>
+                    </div>
+                </div>
+                <button class="btn btn-primary w-100 rounded-pill">გაფილტვრა</button>
+            </div>
+        </aside>
+
+        <div class="col-lg-9">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="fw-bold">SSD მეხსიერება</h2>
+                <span class="text-muted small">ნაპოვნია 9 პროდუქტი</span>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Existing 3 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="product-card shadow-sm text-center">
+                        <div class="img-container">
+                            <img src="https://m.media-amazon.com/images/I/71jFz0a0K4L._AC_SL1500_.jpg" alt="Samsung 990 Pro">
+                        </div>
+                        <div class="p-3">
+                            <span class="spec-badge">NVMe Gen4</span><span class="spec-badge">2TB</span>
+                            <h6 class="fw-bold my-2">Samsung 990 Pro NVMe M.2</h6>
+                            <p class="text-muted small">Up to 7,450 MB/s Read</p>
+                            <div class="price-tag mb-3">590 ₾</div>
+                            <button class="btn btn-primary w-100 rounded-pill py-2">კალათაში <i class="bi bi-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-6">
+                    <div class="product-card shadow-sm text-center">
+                        <div class="img-container">
+                            <img src="https://m.media-amazon.com/images/I/71+7KZ6K5LL._AC_SL1500_.jpg" alt="WD Black">
+                        </div>
+                        <div class="p-3">
+                            <span class="spec-badge">NVMe Gen4</span><span class="spec-badge">1TB</span>
+                            <h6 class="fw-bold my-2">WD_BLACK SN850X Gaming</h6>
+                            <p class="text-muted small">Optimized for PC & PS5</p>
+                            <div class="price-tag mb-3">345 ₾</div>
+                            <button class="btn btn-primary w-100 rounded-pill py-2">კალათაში <i class="bi bi-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-6">
+                    <div class="product-card shadow-sm text-center">
+                        <div class="img-container">
+                            <img src="https://m.media-amazon.com/images/I/61r5l4pQFqL._AC_SL1500_.jpg" alt="Crucial T705">
+                        </div>
+                        <div class="p-3">
+                            <span class="spec-badge">NVMe Gen5</span><span class="spec-badge">2TB</span>
+                            <h6 class="fw-bold my-2">Crucial T705 PCIe 5.0</h6>
+                            <p class="text-muted small">Ultra Fast 14,500 MB/s</p>
+                            <div class="price-tag mb-3">890 ₾</div>
+                            <button class="btn btn-primary w-100 rounded-pill py-2">კალათაში <i class="bi bi-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Added many -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="product-card shadow-sm text-center">
+                        <div class="img-container">
+                            <img src="https://m.media-amazon.com/images/I/61JjJ7qH0xL._AC_SL1500_.jpg" alt="Samsung 980">
+                        </div>
+                        <div class="p-3">
+                            <span class="spec-badge">NVMe Gen3</span><span class="spec-badge">1TB</span>
+                            <h6 class="fw-bold my-2">Samsung 980 NVMe</h6>
+                            <p class="text-muted small">Reliable Performance</p>
+                            <div class="price-tag mb-3">240 ₾</div>
+                            <button class="btn btn-primary w-100 rounded-pill">კალათაში <i class="bi bi-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-6">
+                    <div class="product-card shadow-sm text-center">
+                        <div class="img-container">
+                            <img src="https://m.media-amazon.com/images/I/71lVwl3q-kL._AC_SL1500_.jpg" alt="Kingston NV2">
+                        </div>
+                        <div class="p-3">
+                            <span class="spec-badge">NVMe Gen4</span><span class="spec-badge">2TB</span>
+                            <h6 class="fw-bold my-2">Kingston NV2 2TB</h6>
+                            <p class="text-muted small">Great Value SSD</p>
+                            <div class="price-tag mb-3">310 ₾</div>
+                            <button class="btn btn-primary w-100 rounded-pill">კალათაში <i class="bi bi-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-6">
+                    <div class="product-card shadow-sm text-center">
+                        <div class="img-container">
+                            <img src="https://m.media-amazon.com/images/I/71bWc6VQy4L._AC_SL1500_.jpg" alt="Crucial MX500">
+                        </div>
+                        <div class="p-3">
+                            <span class="spec-badge">SATA</span><span class="spec-badge">1TB</span>
+                            <h6 class="fw-bold my-2">Crucial MX500 SATA</h6>
+                            <p class="text-muted small">2.5" Classic SSD</p>
+                            <div class="price-tag mb-3">210 ₾</div>
+                            <button class="btn btn-primary w-100 rounded-pill">კალათაში <i class="bi bi-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
